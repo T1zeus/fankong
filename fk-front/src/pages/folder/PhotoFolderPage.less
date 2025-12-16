@@ -1,0 +1,146 @@
+.folder-page {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
+  background: #f5f6fa;
+  overflow: hidden;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e8e8e8;
+  flex-shrink: 0;
+}
+
+.page-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0;
+  color: #22304a;
+  letter-spacing: 0.5px;
+}
+
+.header-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.photo-folder-container {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-content: flex-start;
+  gap: 24px;
+  padding: 8px 0;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid #e8e8e8;
+  flex-shrink: 0;
+}
+
+.empty-state {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 20px;
+  color: #999;
+}
+
+.empty-icon {
+  font-size: 64px;
+  margin-bottom: 16px;
+  opacity: 0.6;
+}
+
+.empty-text {
+  font-size: 16px;
+  color: #999;
+}
+
+.folder-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 120px;
+  height: 174px;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12), 0 1.5px 4px rgba(0, 0, 0, 0.08);
+  padding: 18px 0 12px 0;
+  transition: box-shadow 0.2s, transform 0.2s;
+  cursor: pointer;
+  outline: none;
+  position: relative;
+}
+
+.folder-item:hover,
+.folder-item:focus {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18), 0 3px 8px rgba(0, 0, 0, 0.12);
+  transform: translateY(-4px) scale(1.03);
+  background: #f5f7fa;
+}
+
+.folder-icon {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 8px;
+  border-radius: 12px;
+  background: #f6f6f6;
+}
+
+.folder-name {
+  font-size: 16px;
+  text-align: center;
+  color: #333;
+  word-break: break-all;
+  margin-top: 4px;
+  font-weight: 500;
+}
+
+.folder-count {
+  font-size: 12px;
+  text-align: center;
+  color: #666;
+  margin-top: 4px;
+}
+
+.delete-btn-bg {
+  width: 100%;
+  height: 36px;
+  background: rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0 0 18px 18px;
+  cursor: pointer;
+  margin-top: 0px;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  transition: background 0.2s;
+}
+
+.delete-btn-bg:hover {
+  background: rgba(0, 0, 0, 0.12);
+}
+
+.delete-btn-bg:hover :global(.anticon) {
+  color: #f56c6c !important;
+}
